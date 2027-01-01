@@ -2,7 +2,7 @@ video: 05-visitor-course-catalog
 voice: Fenrir (Gemini TTS), Egyptian Cairo dialect, 48 kHz mono, one voice for all lines
 lines: 14
 video duration: 96.00s, output: 96.00s
-speech total: 69.9s
+speech total: 69.8s
 loudness target: -16 LUFS, true peak < -1.5 dB
 
 notes:
@@ -15,5 +15,6 @@ notes:
   line 10: STILL 0.41s past its window at 1.45x
   line 14: speed-up 1.45x (above the 12% cap) to fit its 3.10s window
   line 14: STILL 0.18s past its window at 1.45x
+  line 10: extra 1.017x so it does not touch line 11's start
 
 deviation from the spec: lines that could not fit their window even at a fast pace were sped up beyond the +12% the spec allows (up to 1.45x) instead of cutting words or overlapping the next line.
