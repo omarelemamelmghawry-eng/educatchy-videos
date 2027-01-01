@@ -1,0 +1,12 @@
+video: 22-parent-add-child
+voice: Fenrir (Gemini TTS), Egyptian Cairo dialect, 48 kHz mono, one voice for all lines
+lines: 7
+video duration: 57.73s, output: 57.73s
+speech total: 35.2s
+loudness target: -16 LUFS, true peak < -1.5 dB
+
+notes:
+  line 5: speed-up 1.08x to fit its 4.60s window
+  line 6: speed-up 1.07x to fit its 6.00s window
+
+deviation from the spec: lines that could not fit their window even at a fast pace were sped up beyond the +12% the spec allows (up to 1.45x) instead of cutting words or overlapping the next line.
