@@ -1,0 +1,11 @@
+video: 29-teacher-unlock-rules
+voice: Fenrir (Gemini TTS), Egyptian Cairo dialect, 48 kHz mono, one voice for all lines
+lines: 4
+video duration: 38.40s, output: 38.40s
+speech total: 28.0s
+loudness target: -16 LUFS, true peak < -1.5 dB
+
+notes:
+  none
+
+deviation from the spec: lines that could not fit their window even at a fast pace were sped up beyond the +12% the spec allows (up to 1.45x) instead of cutting words or overlapping the next line.
