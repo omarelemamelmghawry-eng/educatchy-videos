@@ -1,0 +1,13 @@
+video: 39-admin-payments-log
+voice: Fenrir (Gemini TTS), Egyptian Cairo dialect, 48 kHz mono, one voice for all lines
+lines: 4
+video duration: 28.33s, output: 28.33s
+speech total: 21.5s
+loudness target: -16 LUFS, true peak < -1.5 dB
+
+notes:
+  line 1: speed-up 1.05x to fit its 4.70s window
+  line 2: speed-up 1.12x to fit its 6.90s window
+  line 3: speed-up 1.20x (above the 12% cap) to fit its 6.60s window
+
+deviation from the spec: lines that could not fit their window even at a fast pace were sped up beyond the +12% the spec allows (up to 1.45x) instead of cutting words or overlapping the next line.
