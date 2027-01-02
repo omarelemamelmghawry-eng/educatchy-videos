@@ -1,0 +1,13 @@
+video: 42-admin-messages
+voice: Fenrir (Gemini TTS), Egyptian Cairo dialect, 48 kHz mono, one voice for all lines
+lines: 3
+video duration: 22.80s, output: 22.80s
+speech total: 15.5s
+loudness target: -16 LUFS, true peak < -1.5 dB
+
+notes:
+  line 1: speed-up 1.19x (above the 12% cap) to fit its 6.00s window
+  line 2: speed-up 1.08x to fit its 6.00s window
+  line 3: speed-up 1.06x to fit its 3.60s window
+
+deviation from the spec: lines that could not fit their window even at a fast pace were sped up beyond the +12% the spec allows (up to 1.45x) instead of cutting words or overlapping the next line.
