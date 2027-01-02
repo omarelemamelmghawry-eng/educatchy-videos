@@ -1,0 +1,11 @@
+video: 34-teacher-own-public-page
+voice: Fenrir (Gemini TTS), Egyptian Cairo dialect, 48 kHz mono, one voice for all lines
+lines: 3
+video duration: 33.07s, output: 33.07s
+speech total: 13.9s
+loudness target: -16 LUFS, true peak < -1.5 dB
+
+notes:
+  line 3: speed-up 1.06x to fit its 3.10s window
+
+deviation from the spec: lines that could not fit their window even at a fast pace were sped up beyond the +12% the spec allows (up to 1.45x) instead of cutting words or overlapping the next line.
